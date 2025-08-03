@@ -1,0 +1,35 @@
+{
+  "name": "mbmon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon src/index.js --ignore node_modules/*.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/speech": "^7.1.0",
+    "@google-cloud/translate": "^9.1.0",
+    "apify-client": "^2.12.5",
+    "base64url": "^3.0.1",
+    "bcrypt": "^5.0.1",
+    "body-parser": "^1.20.3",
+    "child_process": "^1.0.2",
+    "express": "^4.21.2",
+    "formidable": "^3.5.4",
+    "fs": "0.0.1-security",
+    "hammer": "^0.0.5",
+    "html-to-text": "^9.0.5",
+    "https": "^1.0.0",
+    "mongodb": "^3.7.3",
+    "nodemailer": "^6.10.0",
+    "nodemon": "^3.1.9",
+    "openai": "^5.5.1",
+    "playwright": "^1.54.1",
+    "react-hammerjs": "^1.0.1",
+    "serialport": "^13.0.0",
+    "ws": "^8.18.0"
+  }
+}
